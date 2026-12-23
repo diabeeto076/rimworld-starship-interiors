@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_BrushedPipe</defName>
+    <label>brushed steel pipe trench</label>
+    <description>A grated trench of pipes, one tile wide. Lay it in lines; corners, ends and junctions form by themselves.</description>
+    <thingClass>StarshipInteriors.Building_Pipe</thingClass>
+    <uiOrder>30</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Pipes/Brushed/pipe_EW</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Pipes/Brushed/pipe_EW</uiIconPath>
+    <costList><Steel>2</Steel></costList>
+    <modExtensions>
+      <li Class="StarshipInteriors.PipeExtension">
+        <set>Brushed</set>
+        <wide>false</wide>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_BrushedWidePipe</defName>
+    <label>brushed steel wide pipe trench</label>
+    <description>One half of a pipe run. Lay it two tiles wide and the halves form a single run down the middle.</description>
+    <thingClass>StarshipInteriors.Building_Pipe</thingClass>
+    <uiOrder>31</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Pipes/Brushed/wide_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Pipes/Brushed/wide_icon</uiIconPath>
+    <costList><Steel>1</Steel></costList>
+    <modExtensions>
+      <li Class="StarshipInteriors.PipeExtension">
+        <set>Brushed</set>
+        <wide>true</wide>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_IndustrialPipe</defName>
+    <label>industrial pipe trench</label>
+    <description>A grated trench of pipes, one tile wide. Lay it in lines; corners, ends and junctions form by themselves.</description>
+    <thingClass>StarshipInteriors.Building_Pipe</thingClass>
+    <uiOrder>32</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Pipes/Industrial/pipe_EW</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Pipes/Industrial/pipe_EW</uiIconPath>
+    <costList><Steel>2</Steel></costList>
+    <modExtensions>
+      <li Class="StarshipInteriors.PipeExtension">
+        <set>Industrial</set>
+        <wide>false</wide>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_IndustrialWidePipe</defName>
+    <label>industrial wide pipe trench</label>
+    <description>One half of a pipe run. Lay it two tiles wide and the halves form a single run down the middle.</description>
+    <thingClass>StarshipInteriors.Building_Pipe</thingClass>
+    <uiOrder>33</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Pipes/Industrial/wide_icon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Pipes/Industrial/wide_icon</uiIconPath>
+    <costList><Steel>1</Steel></costList>
+    <modExtensions>
+      <li Class="StarshipInteriors.PipeExtension">
+        <set>Industrial</set>
+        <wide>true</wide>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

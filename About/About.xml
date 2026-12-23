@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Starship Interiors</name>
+  <author>diabeeto076</author>
+  <packageId>hieronymuski.StarshipInteriors</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Make your base look like the inside of a spaceship, in two styles: clean brushed steel and worn industrial.
+
+- Seamless deck floors
+- Bulkhead walls
+- Sliding doors, one and two tiles wide
+- Pipe trenches, one tile wide or split over a two-wide floor
+- Floor details: drains, grates, hatches, markings
+- Light strips for floor and wall that ring a hallway with light
+
+Everything is under Architect &gt; Starship.</description>
+</ModMetaData>

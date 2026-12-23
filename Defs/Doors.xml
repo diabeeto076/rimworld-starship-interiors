@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="DoorBase">
+    <defName>SI_BrushedDoor</defName>
+    <label>brushed steel sliding door</label>
+    <description>A brushed steel sliding door. It opens quickly when powered and can still be opened by hand.</description>
+    <thingClass>StarshipInteriors.Building_StarDoor</thingClass>
+    <designationCategory>SI_Starship</designationCategory>
+    <uiOrder>40</uiOrder>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <useBlueprintGraphicAsGhost>false</useBlueprintGraphicAsGhost>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Doors/BrushedDoor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1,1)</drawSize>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Doors/BrushedDoor_north</uiIconPath>
+    <stuffCategories Inherit="False" />
+    <costList><Steel>30</Steel></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <building Inherit="True">
+      <paintable>false</paintable>
+      <isAirtight>true</isAirtight>
+      <isSupportDoor>false</isSupportDoor>
+      <blueprintClass>Blueprint_Door</blueprintClass>
+      <blueprintGraphicData Inherit="False">
+        <texPath>Things/Building/StarshipInteriors/Doors/BrushedDoor</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(1,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="DoorBase">
+    <defName>SI_BrushedWideDoor</defName>
+    <label>brushed steel double sliding door</label>
+    <description>A brushed steel sliding door two tiles wide, with two panels to each side. It opens quickly when powered and can still be opened by hand.</description>
+    <thingClass>StarshipInteriors.Building_StarDoor</thingClass>
+    <designationCategory>SI_Starship</designationCategory>
+    <uiOrder>41</uiOrder>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Doors/BrushedWideDoor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(2,1)</drawSize>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Doors/BrushedWideDoor_north</uiIconPath>
+    <stuffCategories Inherit="False" />
+    <costList><Steel>55</Steel></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <statBases>
+      <WorkToBuild>2000</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <building Inherit="True">
+      <paintable>false</paintable>
+      <isAirtight>true</isAirtight>
+      <isSupportDoor>true</isSupportDoor>
+      <blueprintClass>Blueprint_Build</blueprintClass>
+      <blueprintGraphicData Inherit="False">
+        <texPath>Things/Building/StarshipInteriors/Doors/BrushedWideDoor</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(2,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>80</basePowerConsumption>
+      </li>
+    </comps>
+    <placeWorkers Inherit="False">
+      <li>PlaceWorker_MultiCellDoor</li>
+    </placeWorkers>
+  </ThingDef>
+  <ThingDef ParentName="DoorBase">
+    <defName>SI_IndustrialDoor</defName>
+    <label>industrial sliding door</label>
+    <description>A industrial sliding door. It opens quickly when powered and can still be opened by hand.</description>
+    <thingClass>StarshipInteriors.Building_StarDoor</thingClass>
+    <designationCategory>SI_Starship</designationCategory>
+    <uiOrder>42</uiOrder>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <useBlueprintGraphicAsGhost>false</useBlueprintGraphicAsGhost>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Doors/IndustrialDoor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1,1)</drawSize>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Doors/IndustrialDoor_north</uiIconPath>
+    <stuffCategories Inherit="False" />
+    <costList><Steel>30</Steel></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <building Inherit="True">
+      <paintable>false</paintable>
+      <isAirtight>true</isAirtight>
+      <isSupportDoor>false</isSupportDoor>
+      <blueprintClass>Blueprint_Door</blueprintClass>
+      <blueprintGraphicData Inherit="False">
+        <texPath>Things/Building/StarshipInteriors/Doors/IndustrialDoor</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(1,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="DoorBase">
+    <defName>SI_IndustrialWideDoor</defName>
+    <label>industrial double sliding door</label>
+    <description>A industrial sliding door two tiles wide, with two panels to each side. It opens quickly when powered and can still be opened by hand.</description>
+    <thingClass>StarshipInteriors.Building_StarDoor</thingClass>
+    <designationCategory>SI_Starship</designationCategory>
+    <uiOrder>43</uiOrder>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Doors/IndustrialWideDoor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(2,1)</drawSize>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Doors/IndustrialWideDoor_north</uiIconPath>
+    <stuffCategories Inherit="False" />
+    <costList><Steel>55</Steel></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <statBases>
+      <WorkToBuild>2000</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <building Inherit="True">
+      <paintable>false</paintable>
+      <isAirtight>true</isAirtight>
+      <isSupportDoor>true</isSupportDoor>
+      <blueprintClass>Blueprint_Build</blueprintClass>
+      <blueprintGraphicData Inherit="False">
+        <texPath>Things/Building/StarshipInteriors/Doors/IndustrialWideDoor</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(2,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>80</basePowerConsumption>
+      </li>
+    </comps>
+    <placeWorkers Inherit="False">
+      <li>PlaceWorker_MultiCellDoor</li>
+    </placeWorkers>
+  </ThingDef>
+</Defs>

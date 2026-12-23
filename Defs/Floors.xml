@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>SI_BrushedFloor</defName>
+    <label>brushed steel deck</label>
+    <description>Continuous brushed steel deck plating with no tile joints, for the inside of a ship.</description>
+    <texturePath>Terrain/Surfaces/StarshipInteriors/BrushedSteel</texturePath>
+    <uiIconPath>Terrain/Surfaces/StarshipInteriors/BrushedSteel</uiIconPath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>398</renderPrecedence>
+    <designationCategory>SI_Starship</designationCategory>
+    <constructEffect>ConstructMetal</constructEffect>
+    <uiOrder>10</uiOrder>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <costList><Steel>4</Steel></costList>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>SI_IndustrialFloor</defName>
+    <label>industrial deck</label>
+    <description>Continuous industrial deck plating with no tile joints, for the inside of a ship.</description>
+    <texturePath>Terrain/Surfaces/StarshipInteriors/Iron</texturePath>
+    <uiIconPath>Terrain/Surfaces/StarshipInteriors/Iron</uiIconPath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>399</renderPrecedence>
+    <designationCategory>SI_Starship</designationCategory>
+    <constructEffect>ConstructMetal</constructEffect>
+    <uiOrder>11</uiOrder>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <costList><Steel>4</Steel></costList>
+  </TerrainDef>
+</Defs>

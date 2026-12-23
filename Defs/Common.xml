@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <DesignationCategoryDef>
+    <defName>SI_Starship</defName>
+    <label>starship</label>
+    <order>340</order>
+    <specialDesignatorClasses>
+      <li>Designator_Cancel</li>
+      <li>Designator_Deconstruct</li>
+      <li>Designator_RemoveFloor</li>
+      <li>StarshipInteriors.Designator_BrushedDecals</li>
+      <li>StarshipInteriors.Designator_IndustrialDecals</li>
+    </specialDesignatorClasses>
+  </DesignationCategoryDef>
+
+  <!-- Flat things set into the floor: walk over them, build over them. -->
+  <ThingDef Name="SI_FloorPieceBase" ParentName="BuildingBase" Abstract="True">
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <fillPercent>0</fillPercent>
+    <clearBuildingArea>false</clearBuildingArea>
+    <blockWind>false</blockWind>
+    <rotatable>false</rotatable>
+    <drawerType>MapMeshOnly</drawerType>
+    <designationCategory>SI_Starship</designationCategory>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isInert>true</isInert>
+    </building>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_drain_round</defName>
+    <label>brushed steel round drain</label>
+    <description>A round drain set flush into the deck. Decoration only.</description>
+    <uiOrder>50</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_drain_round</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_drain_round</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_drain_square</defName>
+    <label>brushed steel square drain</label>
+    <description>A square drain set flush into the deck. Decoration only.</description>
+    <uiOrder>51</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_drain_square</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_drain_square</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_drain_slot</defName>
+    <label>brushed steel slot drain</label>
+    <description>A slot drain set flush into the deck. Decoration only.</description>
+    <uiOrder>52</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_drain_slot</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_drain_slot_east</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_vent_grate</defName>
+    <label>brushed steel vent grate</label>
+    <description>A vent grate set flush into the deck. Decoration only.</description>
+    <uiOrder>53</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_vent_grate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_vent_grate</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_pipe_window</defName>
+    <label>brushed steel pipe window</label>
+    <description>A pipe window set flush into the deck. Decoration only.</description>
+    <uiOrder>54</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_pipe_window</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_pipe_window</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_access_hatch</defName>
+    <label>brushed steel access hatch</label>
+    <description>A access hatch set flush into the deck. Decoration only.</description>
+    <uiOrder>55</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_access_hatch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_access_hatch</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_round_hatch</defName>
+    <label>brushed steel round hatch</label>
+    <description>A round hatch set flush into the deck. Decoration only.</description>
+    <uiOrder>56</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_round_hatch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_round_hatch</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_floor_socket</defName>
+    <label>brushed steel floor socket</label>
+    <description>A floor socket set flush into the deck. Decoration only.</description>
+    <uiOrder>57</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_floor_socket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_floor_socket</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_hazard_frame</defName>
+    <label>brushed steel hazard frame</label>
+    <description>A hazard frame set flush into the deck. Decoration only.</description>
+    <uiOrder>58</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_hazard_frame</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_hazard_frame</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_arrow</defName>
+    <label>brushed steel floor arrow</label>
+    <description>A floor arrow set flush into the deck. Decoration only.</description>
+    <uiOrder>59</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_arrow</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_arrow_east</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Brushed_deck_number</defName>
+    <label>brushed steel deck marking</label>
+    <description>Two painted bars with your own lettering between them, up to 5 characters. Select it and use Rename.</description>
+    <uiOrder>60</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Brushed_deck_number</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Brushed_deck_number_icon</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+    <comps>
+      <li Class="StarshipInteriors.CompProperties_Marking">
+        <set>Brushed</set>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_drain_round</defName>
+    <label>industrial round drain</label>
+    <description>A round drain set flush into the deck. Decoration only.</description>
+    <uiOrder>70</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_drain_round</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_drain_round</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_drain_square</defName>
+    <label>industrial square drain</label>
+    <description>A square drain set flush into the deck. Decoration only.</description>
+    <uiOrder>71</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_drain_square</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_drain_square</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_drain_slot</defName>
+    <label>industrial slot drain</label>
+    <description>A slot drain set flush into the deck. Decoration only.</description>
+    <uiOrder>72</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_drain_slot</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_drain_slot_east</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_vent_grate</defName>
+    <label>industrial vent grate</label>
+    <description>A vent grate set flush into the deck. Decoration only.</description>
+    <uiOrder>73</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_vent_grate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_vent_grate</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_pipe_window</defName>
+    <label>industrial pipe window</label>
+    <description>A pipe window set flush into the deck. Decoration only.</description>
+    <uiOrder>74</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_pipe_window</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_pipe_window</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_access_hatch</defName>
+    <label>industrial access hatch</label>
+    <description>A access hatch set flush into the deck. Decoration only.</description>
+    <uiOrder>75</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_access_hatch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_access_hatch</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_round_hatch</defName>
+    <label>industrial round hatch</label>
+    <description>A round hatch set flush into the deck. Decoration only.</description>
+    <uiOrder>76</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_round_hatch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_round_hatch</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_floor_socket</defName>
+    <label>industrial floor socket</label>
+    <description>A floor socket set flush into the deck. Decoration only.</description>
+    <uiOrder>77</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_floor_socket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_floor_socket</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_hazard_frame</defName>
+    <label>industrial hazard frame</label>
+    <description>A hazard frame set flush into the deck. Decoration only.</description>
+    <uiOrder>78</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_hazard_frame</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_hazard_frame</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_arrow</defName>
+    <label>industrial floor arrow</label>
+    <description>A floor arrow set flush into the deck. Decoration only.</description>
+    <uiOrder>79</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_arrow</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_arrow_east</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_Industrial_deck_number</defName>
+    <label>industrial deck marking</label>
+    <description>Two painted bars with your own lettering between them, up to 5 characters. Select it and use Rename.</description>
+    <uiOrder>80</uiOrder>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Decals/Industrial_deck_number</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Decals/Industrial_deck_number_icon</uiIconPath>
+    <costList><Steel>3</Steel></costList>
+    <comps>
+      <li Class="StarshipInteriors.CompProperties_Marking">
+        <set>Industrial</set>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

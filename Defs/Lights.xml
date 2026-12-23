@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_BrushedFloorLight</defName>
+    <label>brushed steel floor light strip</label>
+    <description>A light strip set into the deck. Lay it in a line across a hall.</description>
+    <thingClass>StarshipInteriors.Building_StripLight</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Rare</tickerType>
+    <uiOrder>90</uiOrder>
+    <rotatable>true</rotatable>
+    <researchPrerequisites><li>Electricity</li></researchPrerequisites>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Lights/BrushedFloorLight_off</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Lights/BrushedFloorLight_on_north</uiIconPath>
+    <costList><Steel>5</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>5</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(150,205,235,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="StarshipInteriors.LightExtension">
+        <litPath>Things/Building/StarshipInteriors/Lights/BrushedFloorLight_on</litPath>
+        <turns>true</turns>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_BrushedWallLight</defName>
+    <label>brushed steel wall light strip</label>
+    <description>A light strip down the face of a wall. Place it on the floor just below the wall. Together with floor strips it makes a ring of light across a hall.</description>
+    <thingClass>StarshipInteriors.Building_StripLight</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Rare</tickerType>
+    <uiOrder>91</uiOrder>
+    <rotatable>false</rotatable>
+    <researchPrerequisites><li>Electricity</li></researchPrerequisites>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Lights/BrushedWallLight_off</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawOffset>(0,0,1)</drawOffset>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Lights/BrushedWallLight_on</uiIconPath>
+    <costList><Steel>10</Steel></costList>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <placeWorkers>
+      <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <building>
+      <isAttachment>true</isAttachment>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>10</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(150,205,235,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="StarshipInteriors.LightExtension">
+        <litPath>Things/Building/StarshipInteriors/Lights/BrushedWallLight_on</litPath>
+        <turns>false</turns>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_IndustrialFloorLight</defName>
+    <label>industrial floor light strip</label>
+    <description>A light strip set into the deck. Lay it in a line across a hall.</description>
+    <thingClass>StarshipInteriors.Building_StripLight</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Rare</tickerType>
+    <uiOrder>92</uiOrder>
+    <rotatable>true</rotatable>
+    <researchPrerequisites><li>Electricity</li></researchPrerequisites>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Lights/IndustrialFloorLight_off</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Lights/IndustrialFloorLight_on_north</uiIconPath>
+    <costList><Steel>5</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>5</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(235,170,90,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="StarshipInteriors.LightExtension">
+        <litPath>Things/Building/StarshipInteriors/Lights/IndustrialFloorLight_on</litPath>
+        <turns>true</turns>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="SI_FloorPieceBase">
+    <defName>SI_IndustrialWallLight</defName>
+    <label>industrial wall light strip</label>
+    <description>A light strip down the face of a wall. Place it on the floor just below the wall. Together with floor strips it makes a ring of light across a hall.</description>
+    <thingClass>StarshipInteriors.Building_StripLight</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Rare</tickerType>
+    <uiOrder>93</uiOrder>
+    <rotatable>false</rotatable>
+    <researchPrerequisites><li>Electricity</li></researchPrerequisites>
+    <graphicData>
+      <texPath>Things/Building/StarshipInteriors/Lights/IndustrialWallLight_off</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawOffset>(0,0,1)</drawOffset>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Lights/IndustrialWallLight_on</uiIconPath>
+    <costList><Steel>10</Steel></costList>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <placeWorkers>
+      <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <building>
+      <isAttachment>true</isAttachment>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>10</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(235,170,90,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="StarshipInteriors.LightExtension">
+        <litPath>Things/Building/StarshipInteriors/Lights/IndustrialWallLight_on</litPath>
+        <turns>false</turns>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

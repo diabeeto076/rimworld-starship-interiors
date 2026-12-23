@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="Wall">
+    <defName>SI_BrushedWall</defName>
+    <label>brushed steel bulkhead</label>
+    <description>A brushed steel ship wall. It holds up a roof like any other wall.</description>
+    <designationCategory>SI_Starship</designationCategory>
+    <uiOrder>20</uiOrder>
+    <graphicData Inherit="False">
+      <texPath>Things/Building/StarshipInteriors/Walls/BrushedWall_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>CornerFiller</linkType>
+      <linkFlags>
+        <li>Wall</li>
+        <li>Rock</li>
+      </linkFlags>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+        <edgeTop>Damage/Edge</edgeTop>
+        <edgeBot>Damage/Edge</edgeBot>
+        <edgeLeft>Damage/Edge</edgeLeft>
+        <edgeRight>Damage/Edge</edgeRight>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Walls/BrushedWall_Icon</uiIconPath>
+    <uiIconPathsStuff Inherit="False" />
+    <stuffCategories Inherit="False" />
+    <costStuffCount>0</costStuffCount>
+    <costList><Steel>5</Steel></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <building>
+      <paintable>false</paintable>
+      <isAirtight>true</isAirtight>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Wall">
+    <defName>SI_IndustrialWall</defName>
+    <label>industrial bulkhead</label>
+    <description>A industrial ship wall. It holds up a roof like any other wall.</description>
+    <designationCategory>SI_Starship</designationCategory>
+    <uiOrder>21</uiOrder>
+    <graphicData Inherit="False">
+      <texPath>Things/Building/StarshipInteriors/Walls/IndustrialWall_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>CornerFiller</linkType>
+      <linkFlags>
+        <li>Wall</li>
+        <li>Rock</li>
+      </linkFlags>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+        <edgeTop>Damage/Edge</edgeTop>
+        <edgeBot>Damage/Edge</edgeBot>
+        <edgeLeft>Damage/Edge</edgeLeft>
+        <edgeRight>Damage/Edge</edgeRight>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipInteriors/Walls/IndustrialWall_Icon</uiIconPath>
+    <uiIconPathsStuff Inherit="False" />
+    <stuffCategories Inherit="False" />
+    <costStuffCount>0</costStuffCount>
+    <costList><Steel>5</Steel></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <building>
+      <paintable>false</paintable>
+      <isAirtight>true</isAirtight>
+    </building>
+  </ThingDef>
+</Defs>
