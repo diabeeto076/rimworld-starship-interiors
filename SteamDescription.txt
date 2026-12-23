@@ -1,0 +1,23 @@
+[h1]Starship Interiors[/h1]
+Make your base look like the inside of a spaceship, in two styles: [b]clean brushed steel[/b] and [b]worn industrial[/b].
+
+[h2]What's included, in both styles[/h2]
+[list]
+[*][b]Deck floors[/b] with no tile joints
+[*][b]Bulkhead walls[/b]
+[*][b]Sliding doors[/b], one and two tiles wide
+[*][b]Pipe trenches[/b], one tile wide or split across a two-wide floor. Corners and junctions form by themselves.
+[*][b]Thresholds[/b], grooved or tread, to cover the joint between two floors
+[*][b]Floor details:[/b] drains, grates, hatches, sockets, hazard frames and arrows
+[*][b]Deck markings:[/b] paint your own text, up to 5 characters
+[*][b]Light strips[/b] for floor and wall that ring a hallway with light
+[/list]
+
+[h2]How to use it[/h2]
+[list]
+[*]Everything is under [b]Architect > Starship[/b].
+[*]Right-click a decal button to pick a detail.
+[*]Rotate a threshold to choose which edge of the tile it lies on.
+[*]Select a deck marking and click Rename to change its text.
+[*]Lights need electricity. Doors open faster when powered.
+[/list]
